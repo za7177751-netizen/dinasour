@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090609">
+  <title>For Arooj Fatima ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- PASSWORD LOCK SCREEN -->
+<div id="lockScreen">
+
+    <div class="lock-content">
+
+        <div class="heart-icon">❤️</div>
+
+        <p class="lock-subtitle">A SPECIAL PLACE FOR YOU</p>
+
+        <h1>Some Memories Never Fade</h1>
+
+        <p class="lock-description">
+            Before entering this little world,
+            prove that you remember one special date.
+        </p>
+
+        <h3>WHEN WERE YOU BORN?</h3>
+
+        <input
+            type="password"
+            id="dobPassword"
+            placeholder="DD-MM-YYYY"
+            maxlength="10"
+        >
+
+        <button onclick="unlockWebsite()">
+            UNLOCK MY MEMORIES ♡
+        </button>
+
+        <p id="errorMessage"></p>
+
+        <div class="lock-footer">
+            MADE WITH MEMORIES ❤️
+        </div>
+
+    </div>
+
+</div>
+  <!-- CUSTOM CURSOR GLOW -->
+<div class="cursor-glow" id="cursorGlow"></div>
+  <!-- SCROLL PROGRESS BAR -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- BACK TO TOP BUTTON -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  ↑
+</button>
+  <div class="grain"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <nav class="topbar">
+    <a class="brand" href="#home">A<span>♥</span></a>
+    <span class="nav-note">A little story, made with love</span>
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle music">♫ <span>Music</span></button>
+  </nav>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> A STORY THAT MEANS EVERYTHING <span></span></p>
+        <h1>For <em>Arooj</em><br><span>Fatima</span></h1>
+        <p class="hero-sub">Some moments stay with us forever.<br>This little corner of the world is for yours.</p>
+        <a class="primary-btn" href="#story">Open our story <span>↘</span></a>
+        <p class="since">A collection of moments, dates & feelings</p>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="heart-glow">♥</div>
+        <div class="hero-photo photo-frame">
+          <img src="assets/fvrt.jpg" alt="Arooj's photo" onerror="this.parentElement.classList.add('photo-empty')">
+          <div class="photo-placeholder"><span>YOUR FAVORITE PHOTO</span><small>Your favorite memory belongs here </small></div>
+        </div>
+        <span class="floating-word word-one">always</span>
+        <span class="floating-word word-two">♥</span>
+      </div>
+      <div class="scroll-cue">SCROLL TO FEEL THE STORY <span>↓</span></div>
+    </section>
+
+    <section class="intro section" id="story">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A FEW WORDS BEFORE WE BEGIN</p>
+        <h2>Not just dates.<br><em>Little pieces of a story.</em></h2>
+      </div>
+      <p class="intro-text reveal">Arooj, this page is a small place for the memories that deserve to be remembered. From the first time I saw you to the first time we spoke — every date has its own little meaning.</p>
+      <div class="divider-heart">✦ <span>♥</span> ✦</div>
+    </section>
+
+<section class="timeline-section section">
+
+  <div class="section-heading reveal">
+    <p class="eyebrow">THE BEGINNING OF OUR TIMELINE</p>
+    <h2>Three dates.<br><em>A thousand feelings.</em></h2>
+  </div>
+
+  <div class="timeline">
+
+    <!-- 22 November 2021 -->
+    <article class="timeline-card reveal">
+      <div class="timeline-date">
+        22
+        <b>NOV</b>
+        <small>2021</small>
+      </div>
+
+      <div class="timeline-line"><i></i></div>
+
+      <div class="timeline-content">
+        <span class="number">01 / THE FIRST SIGHT</span>
+        <h3>The day I first saw you</h3>
+        <p>22 November 2021 — a date I still remember. I didn't know then how special this memory would become.</p>
+      </div>
+    </article>
+
+
+    <!-- 13 March 2023 -->
+    <article class="timeline-card reverse reveal">
+      <div class="timeline-date">
+        13
+        <b>MAR</b>
+        <small>2023</small>
+      </div>
+
+      <div class="timeline-line"><i></i></div>
+
+      <div class="timeline-content">
+        <span class="number">02 / THE FIRST WORDS</span>
+        <h3>The first time we talked</h3>
+        <p>13 March 2023 — the day our story gained its first conversation. Some beginnings are quiet, but unforgettable.</p>
+      </div>
+    </article>
+
+
+    <!-- 9 July 2007 -->
+    <article class="timeline-card reveal">
+      <div class="timeline-date">
+        09
+        <b>JUL</b>
+        <small>2007</small>
+      </div>
+
+      <div class="timeline-line"><i></i></div>
+
+      <div class="timeline-content">
+        <span class="number">03 / HER SPECIAL DAY</span>
+        <h3>The day Arooj was born</h3>
+        <p>9 July 2007 — the world became a little brighter on this day. My special day. ❤️</p>
+      </div>
+    </article>
+
+
+    <!-- 29 May 2023 -->
+    <article class="timeline-card reverse reveal">
+      <div class="timeline-date">
+        29
+        <b>MAY</b>
+        <small>2023</small>
+      </div>
+
+      <div class="timeline-line"><i></i></div>
+
+      <div class="timeline-content">
+        <span class="number">04 / THREE SPECIAL WORDS</span>
+        <h3>The Luckiest Day of My Life</h3>
+        <p>On this day, you said "I love you" to me for the very first time. I cannot explain how happy I was in that moment. It became one of the most beautiful memories of my life. Truly, my luckiest day. ❤️</p>
+      </div>
+    </article>
+
+
+    <!-- 1 August 2023 -->
+    <article class="timeline-card reveal">
+      <div class="timeline-date">
+        01
+        <b>AUG</b>
+        <small>2023</small>
+      </div>
+
+      <div class="timeline-line"><i></i></div>
+
+      <div class="timeline-content">
+        <span class="number">05 / OUR COLLEGE DAY</span>
+        <h3>A Day Together at KIT</h3>
+        <p>We went to college together at KIT for the first time. You were walking behind me, and even that little moment became a memory I still hold close to my heart. Some ordinary days become unforgettable.</p>
+      </div>
+    </article>
+
+
+    <!-- 25 April 2025 -->
+    <article class="timeline-card reverse reveal">
+      <div class="timeline-date">
+        25
+        <b>APR</b>
+        <small>2025</small>
+      </div>
+
+      <div class="timeline-line"><i></i></div>
+
+      <div class="timeline-content">
+        <span class="number">06 / A BEAUTIFUL MEMORY</span>
+        <h3>You Looked Absolutely Beautiful</h3>
+        <p>I saw you that day wearing Mehndi, and honestly, you looked more beautiful than words could ever describe. I still remember how special you looked. That moment is still alive in my heart.</p>
+      </div>
+    </article>
+
+
+    <!-- 26 July 2025 -->
+    <article class="timeline-card reveal">
+      <div class="timeline-date">
+        26
+        <b>JUL</b>
+        <small>2025</small>
+      </div>
+
+      <div class="timeline-line"><i></i></div>
+
+      <div class="timeline-content">
+        <span class="number">07 / THE DAY TIME STOOD STILL</span>
+        <h3>The Day My Time Stood Still</h3>
+        <p>The day you walked away, a part of my world seemed to stop. Days kept passing, but my heart never truly moved on from that moment. Even today, it feels like my time is still standing right there. Some memories never leave us. 💔</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+    <section class="gallery-section section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">THE MEMORY WALL</p>
+        <h2>Moments worth<br><em>keeping close.</em></h2>
+        <p class="section-desc"></p>
+      </div>
+
+      <div class="gallery">
+  <figure class="gallery-item tall reveal">
+    <img src="assets/flower.jpg" alt="Memory 1">
+    <figcaption><span>MEMORY 01</span><b>A beautiful moment</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item wide reveal">
+    <img src="assets/hand.hair.jpg" alt="Memory 2">
+    <figcaption><span>MEMORY 02</span><b>A little happiness</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item reveal">
+    <img src="assets/blask.jpg" alt="Memory 3">
+    <figcaption><span>MEMORY 03</span><b>Forever remembered</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item reveal">
+    <img src="assets/colg.jpg" alt="Memory 4">
+    <figcaption><span>MEMORY 04</span><b>A special memory</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item reveal">
+    <img src="assets/front.hair.jpg" alt="Memory 5">
+    <figcaption><span>MEMORY 05</span><b>One for my heart</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item reveal">
+    <img src="assets/sitting.jpg" alt="Memory 6">
+    <figcaption><span>MEMORY 06</span><b>Beautiful memories</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item reveal">
+    <img src="assets/forme.jpg" alt="Memory 7">
+    <figcaption><span>MEMORY 07</span><b>A moment to cherish</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item reveal">
+    <img src="assets/bottom.jpg" alt="Memory 8">
+    <figcaption><span>MEMORY 08</span><b>Always special</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item reveal">
+    <img src="assets/looking.fornt.jpg" alt="Memory 9">
+    <figcaption><span>MEMORY 09</span><b>Close to my heart</b></figcaption>
+  </figure>
+
+  <figure class="gallery-item reveal">
+    <img src="assets/fvrt.jpg" alt="Memory 10">
+    <figcaption><span>MEMORY 10</span><b>Never forgotten</b></figcaption>
+  </figure>
+
+</div>
+      <p class="gallery-hint"></p>
+    </section>
+<!-- SPECIAL VIDEOS SECTION -->
+
+<section class="videos-section section">
+  <div class="section-heading reveal">
+    <p class="eyebrow">MOVING MEMORIES</p>
+    <h2>Moments that<br><em>come alive.</em></h2>
+    <p class="section-desc">
+      Some memories deserve to be watched again and again.
+    </p>
+  </div>
+
+  <div class="video-gallery">
+
+    <div class="video-card reveal">
+      <video controls preload="metadata">
+        <source src="assets/Fvrtvid.mp4" type="video/mp4">
+      </video>
+      <h3>Memory 01</h3>
+    </div>
+
+    <div class="video-card reveal">
+      <video controls preload="metadata">
+        <source src="assets/chnglook.mp4" type="video/mp4">
+      </video>
+      <h3>Memory 02</h3>
+    </div>
+
+    <div class="video-card reveal">
+      <video controls preload="metadata">
+        <source src="assets/amazing.mp4" type="video/mp4">
+      </video>
+      <h3>Memory 03</h3>
+    </div>
+
+  </div>
+</section>
+    <section class="letter-section section">
+  <div class="envelope-container reveal" id="envelope">
+
+    <div class="envelope">
+      <div class="envelope-flap"></div>
+
+      <div class="envelope-front">
+        <div class="envelope-heart">♥</div>
+        <p>A letter for Arooj</p>
+        <span>Open with love</span>
+      </div>
+    </div>
+
+    <button class="open-letter-btn" id="openLetter">
+      Open Your Letter ♥
+    </button>
+
+    <div class="letter-paper" id="letterPaper">
+      <div class="letter-top">
+        <span>✦ A LETTER FOR YOU ✦</span>
+        <span>WITH LOVE, ALWAYS</span>
+      </div>
+
+      <div class="letter-seal">♥</div>
+
+      <p class="script">Dear Arooj,</p>
+
+      <h2>Some feelings are<br><em>hard to put into words.</em></h2>
+
+      <p class="letter-body">
+        I made this little website because some memories deserve more than just a place in our minds.
+        I still remember 22 November 2021 — the first time I saw you — and 13 March 2023,
+        when you first spoke to me. These dates became part of a story I never wanted to forget.
+      </p>
+
+      <p class="letter-body">
+        Thank you for being a part of these memories. I hope whenever you visit this page,
+        you feel how much care went into making it for you.
+      </p>
+
+      <p class="script signoff">With heartfelt feelings,</p>
+      <p class="signature">Someone who remembers. <span>♥</span></p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SINCE YOU LEFT SECTION -->
+<section class="waiting-section section">
+  <div class="waiting-content reveal">
+
+    <p class="eyebrow">A DATE I STILL REMEMBER</p>
+
+    <h2>Since <em>you left...</em></h2>
+
+    <p class="waiting-date">26 July 2025</p>
+
+    <div class="sad-emojis">
+      🥺 💔 😔 🥀
+    </div>
+
+    <div class="time-counter">
+      <p>Time has passed since that day</p>
+      <h3 id="daysCounter">Loading...</h3>
+      <span>Days have passed...</span>
+    </div>
+
+    <div class="single-status">
+      <span class="status-dot"></span>
+      <p>Relationship Status</p>
+      <h3>Still Single 🥺</h3>
+      <small>Some feelings don't change overnight.</small>
+    </div>
+
+    <div class="waiting-message">
+      <h3>There Is Something I Want You to Know...</h3>
+
+      <p>
+        Since 26 July 2025, a lot has changed,
+        but some memories still feel the same.
+      </p>
+
+      <p>
+        We both made mistakes. I don't want to blame you
+        or make you feel responsible for everything.
+        I know we both had our reasons and feelings.
+      </p>
+
+      <p>
+        I just wish that one day we could put the
+        misunderstanding aside and talk to each other
+        with the same kindness we once had.
+      </p>
+
+      <p>
+        If your heart ever allows it, I would be grateful
+        for a chance to start again. But whatever you
+        decide, I will respect your feelings.
+      </p>
+
+      <h3>I'm Sorry for the Things I Could Have Done Better. ❤️</h3>
+    </div>
+<div class="timeline">
+  <div class="timeline-item">
+    <span class="timeline-dot"></span>
+    <p class="timeline-date">26 JULY 2025</p>
+    <h3>The Day Everything Changed</h3>
+    <p>A day that became a part of my memories.</p>
+  </div>
+
+  <div class="timeline-item">
+    <span class="timeline-dot"></span>
+    <p class="timeline-date">AFTER THAT DAY</p>
+    <h3>Learning to Move Forward</h3>
+    <p>Time passed, but some memories remained.</p>
+  </div>
+
+  <div class="timeline-item">
+    <span class="timeline-dot"></span>
+    <p class="timeline-date">TODAY</p>
+    <h3>A Wish for Understanding</h3>
+    <p>Hoping that one day we can understand each other again.</p>
+  </div>
+</div>
+  </div>
+  <!-- A NEW BEGINNING SECTION -->
+<section class="reconcile-section section">
+  <div class="reconcile-content reveal">
+
+    <p class="eyebrow">A SMALL WISH FROM MY HEART</p>
+
+    <h2>Can We <em>Start Again?</em></h2>
+
+    <p class="reconcile-intro">
+      I cannot change the past, but I can be honest
+      about my feelings and the things I wish I had done better.
+    </p>
+
+    <div class="reconcile-card">
+      <div class="reconcile-heart">♥</div>
+
+      <h3>Dear Arooj,</h3>
+
+      <p>
+        I don't expect everything to become perfect
+        overnight. I only wish we could understand
+        each other without misunderstandings.
+      </p>
+
+      <p>
+        I am willing to listen, understand, and accept
+        my mistakes. If you ever feel ready, I would
+        love to have one honest conversation with you.
+      </p>
+
+      <p class="reconcile-signature">
+        No pressure. Just a sincere wish. ❤️
+      </p>
+    </div>
+
+    <h3 class="reconcile-question">
+      What would you like to say?
+    </h3>
+
+    <div class="reconcile-buttons">
+      <button class="reconcile-btn" data-message="Thank you for giving this a chance. I hope we can understand each other better, one step at a time. ❤️">
+        I Understand ❤️
+      </button>
+
+      <button class="reconcile-btn" data-message="Take all the time you need. Your feelings matter, and I will respect your space. 🥺">
+        I Need Time 🥺
+      </button>
+
+      <button class="reconcile-btn" data-message="I would be grateful for an honest conversation. Let's listen to each other with an open heart. 💌">
+        I Want to Talk 💌
+      </button>
+    </div>
+
+    <div class="reconcile-response" id="reconcileResponse"></div>
+
+  </div>
+</section>
+
+    <section class="finale section">
+  <div class="finale-content reveal">
+
+    <div class="tiny-stars">✦　·　✧　·　✦</div>
+
+    <p class="eyebrow">ONE LAST THING</p>
+
+    <h2>Some memories<br>never <em>fade.</em></h2>
+
+    <p>And some people will always have a special place in a story.</p>
+
+    <button class="surprise-btn" id="surpriseBtn">
+      A little surprise <span>♥</span>
+    </button>
+
+    <div class="surprise-message" id="surpriseMessage">
+      <div class="surprise-big-heart">♥</div>
+      <p class="eyebrow">A MESSAGE FROM MY HEART</p>
+      <h2>Dear Arooj,</h2>
+      <p>
+        No matter how many days pass, some memories always stay close.
+        You are a beautiful part of a story I will always remember.
+      </p>
+      <p class="surprise-ending">Some stories are never forgotten. ♥</p>
+    </div>
+
+    <div class="final-heart">♥</div>
+
+    <p class="footer-note">MADE WITH ♥ & A LOT OF MEMORIES</p>
+
+  </div>
+</section>
+ <!-- ONE LAST MESSAGE SECTION -->
+<section class="last-message-section reveal">
+
+    <div class="message-container">
+
+        <span class="message-tag">A MESSAGE FROM MY HEART ❤️</span>
+
+        <h2>One Last Thing I Want You to Know...</h2>
+
+        <div class="message-line"></div>
+
+        <div class="message-content">
+
+            <p>
+                Just let me become successful once.
+                Give me a little time, and let me get my job first.
+                After that, if you still wish, we can officially
+                get married and start our lives together.
+            </p>
+
+            <p>
+                And if your answer is no, that's completely okay too.
+                I promise I won't be upset or hold anything against you.
+                Whatever is in your heart, please tell me openly.
+                You don't have to hide your feelings from me.
+            </p>
+
+            <p>
+                The truth is, I still love you.
+                I haven't stopped loving you.
+                It's just that right now, I need some time to build
+                my future. I don't want to make promises without
+                being able to fulfill them.
+            </p>
+
+            <p>
+                Maybe I just need a little more time before I can
+                come back and ask you to give us another chance.
+            </p>
+
+            <p>
+                And one more thing, if someone else comes into
+                your life, that's okay too. Just tell me honestly,
+                block me if you wish, and walk away.
+                I won't think badly of you, not even for a moment.
+                After all, there are plenty of other girls in this
+                world too. 😂
+            </p>
+
+            <p>
+                I just want you to be happy,
+                whether that happiness includes me or not.
+            </p>
+
+        </div>
+
+        <div class="message-ending">
+            <span>❤️</span>
+            <h3>I Still Love You.</h3>
+            <p>And that's something I won't deny.</p>
+        </div>
+
+    </div>
+
+</section>
+  </main>
+  <audio id="bgMusic" src="assets/your-song.mp3" loop></audio>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
